@@ -3,7 +3,7 @@
 Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Hukum → Pasal Hari Ini → Hukum & Syariah → Kupas Kasus Viral. Untuk slot Kupas Kasus Viral, cari isu hukum yang sedang ramai minggu ini; pakai topik cadangan di bawah hanya jika tidak ada yang layak.
 
 ## Tanya Hukum
-- Ditagih pinjol ilegal, wajib bayar? (sudah tayang 2026-11-28)
+- ~~Ditagih pinjol ilegal, wajib bayar?~~ (sudah tayang 2026-11-28)
 - Di-PHK sepihak, apa saja hak pesangon saya?
 - Tetangga bangun rumah melewati batas tanah, apa yang bisa dilakukan?
 - Uang dipinjam teman tidak kembali, bisa dipidanakan?
