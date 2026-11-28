@@ -1,0 +1,39 @@
+# Bank Topik nger.tihukum
+
+Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Hukum → Pasal Hari Ini → Hukum & Syariah → Kupas Kasus Viral. Untuk slot Kupas Kasus Viral, cari isu hukum yang sedang ramai minggu ini; pakai topik cadangan di bawah hanya jika tidak ada yang layak.
+
+## Tanya Hukum
+- Ditagih pinjol ilegal, wajib bayar? (sudah tayang 2026-11-28)
+- Di-PHK sepihak, apa saja hak pesangon saya?
+- Tetangga bangun rumah melewati batas tanah, apa yang bisa dilakukan?
+- Uang dipinjam teman tidak kembali, bisa dipidanakan?
+- Belanja online barang tidak sesuai, apa hak konsumen?
+- Kena tilang elektronik (ETLE), cara cek dan bayarnya
+- Beli tanah tanpa sertifikat, apa risikonya?
+- Rekening diblokir karena judi online padahal bukan pelaku
+- Akun media sosial diretas dan dipakai menipu, siapa yang bertanggung jawab?
+
+## Pasal Hari Ini
+- KUHP baru: pasal penghinaan dan pencemaran nama baik
+- KUHP baru: kumpul kebo dan perzinaan sebagai delik aduan
+- UU Perkawinan: batas usia menikah dan dispensasi kawin
+- UU PDP: hak Anda atas data pribadi
+- UU ITE: kapan unggahan medsos bisa dipidana
+- UU Ketenagakerjaan/Cipta Kerja: aturan kontrak PKWT
+- UU Perlindungan Konsumen: klausula baku "barang yang sudah dibeli tidak dapat dikembalikan"
+- UUPA: beda SHM, HGB, dan girik
+
+## Hukum & Syariah
+- Waris: hukum Islam (KHI) vs hukum perdata, mana yang berlaku?
+- Nikah siri: sah agama, tapi apa akibat hukumnya?
+- Harta gono-gini setelah cerai menurut KHI
+- Hibah dan wasiat: batas sepertiga dan aturan hukumnya
+- Bunga bank, riba, dan bank syariah dari sisi hukum
+- Talak di luar pengadilan: sah agama, sah negara?
+- Zakat bisa mengurangi pajak? Aturan zakat sebagai pengurang penghasilan kena pajak
+- Anak angkat dalam Islam dan hukum Indonesia
+
+## Kupas Kasus Viral (cadangan)
+- Penipuan berkedok kurir paket (file APK)
+- Debt collector menarik kendaraan di jalan, bolehkah?
+- Rekaman CCTV tetangga diunggah ke medsos, melanggar hukum?
