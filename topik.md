@@ -14,7 +14,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Akun media sosial diretas dan dipakai menipu, siapa yang bertanggung jawab?
 
 ## Pasal Hari Ini
-- KUHP baru: pasal penghinaan dan pencemaran nama baik
+- ~~KUHP baru: pasal penghinaan dan pencemaran nama baik~~ (sudah tayang 2026-11-29)
 - KUHP baru: kumpul kebo dan perzinaan sebagai delik aduan
 - UU Perkawinan: batas usia menikah dan dispensasi kawin
 - UU PDP: hak Anda atas data pribadi
