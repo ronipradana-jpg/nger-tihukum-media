@@ -27,7 +27,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - UUPA: beda SHM, HGB, dan girik
 
 ## Hukum & Syariah
-- Waris: hukum Islam (KHI) vs hukum perdata, mana yang berlaku?
+- ~~Waris: hukum Islam (KHI) vs hukum perdata, mana yang berlaku?~~ (sudah tayang 2026-11-30)
 - Nikah siri: sah agama, tapi apa akibat hukumnya?
 - Harta gono-gini setelah cerai menurut KHI
 - Hibah dan wasiat: batas sepertiga dan aturan hukumnya
