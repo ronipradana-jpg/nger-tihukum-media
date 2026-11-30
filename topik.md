@@ -3,6 +3,7 @@
 Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Hukum → Pasal Hari Ini → Hukum & Syariah → Kupas Kasus Viral. Untuk slot Kupas Kasus Viral, cari isu hukum yang sedang ramai minggu ini; pakai topik cadangan di bawah hanya jika tidak ada yang layak.
 
 ## Tanya Hukum
+- Diamankan polisi saat ikut demo, apa hak saya menurut KUHAP baru? (usulan analisis 2026-11-30)
 - ~~Ditagih pinjol ilegal, wajib bayar?~~ (sudah tayang 2026-11-28)
 - Di-PHK sepihak, apa saja hak pesangon saya?
 - Tetangga bangun rumah melewati batas tanah, apa yang bisa dilakukan?
@@ -14,6 +15,8 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Akun media sosial diretas dan dipakai menipu, siapa yang bertanggung jawab?
 
 ## Pasal Hari Ini
+- KUHP baru: pasal unjuk rasa tanpa pemberitahuan, demo bisa dipidana? (usulan analisis 2026-11-30)
+- PP Tunas: batas usia anak di media sosial, apa kewajiban platform dan orang tua? (usulan analisis 2026-11-30)
 - ~~KUHP baru: pasal penghinaan dan pencemaran nama baik~~ (sudah tayang 2026-11-29)
 - KUHP baru: kumpul kebo dan perzinaan sebagai delik aduan
 - UU Perkawinan: batas usia menikah dan dispensasi kawin
@@ -34,6 +37,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Anak angkat dalam Islam dan hukum Indonesia
 
 ## Kupas Kasus Viral (cadangan)
+- Isu penyadapan 2026: kapan penyadapan sah menurut hukum, dan apa hak warga? (usulan analisis 2026-11-30)
 - Penipuan berkedok kurir paket (file APK)
 - Debt collector menarik kendaraan di jalan, bolehkah?
 - Rekaman CCTV tetangga diunggah ke medsos, melanggar hukum?
