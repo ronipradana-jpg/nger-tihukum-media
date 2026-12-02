@@ -3,7 +3,7 @@
 Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Hukum → Pasal Hari Ini → Hukum & Syariah → Kupas Kasus Viral. Untuk slot Kupas Kasus Viral, cari isu hukum yang sedang ramai minggu ini; pakai topik cadangan di bawah hanya jika tidak ada yang layak.
 
 ## Tanya Hukum
-- ~~Diamankan polisi saat ikut demo, apa hak saya menurut KUHAP baru?~~ (dijadwalkan 2026-12-02)
+- ~~Diamankan polisi saat ikut demo, apa hak saya menurut KUHAP baru?~~ (sudah tayang 2026-12-02)
 - ~~Ditagih pinjol ilegal, wajib bayar?~~ (sudah tayang 2026-11-28)
 - ~~Di-PHK sepihak, apa saja hak pesangon saya?~~ (dijadwalkan 2026-12-06)
 - Tetangga bangun rumah melewati batas tanah, apa yang bisa dilakukan?
