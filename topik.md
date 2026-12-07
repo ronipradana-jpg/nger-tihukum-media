@@ -6,7 +6,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Beli barang/tanah yang ternyata hasil kejahatan orang lain, bisa ikut dirampas negara? (UU Perampasan Aset) (usulan analisis 2026-12-07)
 - ~~Diamankan polisi saat ikut demo, apa hak saya menurut KUHAP baru?~~ (sudah tayang 2026-12-02)
 - ~~Ditagih pinjol ilegal, wajib bayar?~~ (sudah tayang 2026-11-28)
-- ~~Di-PHK sepihak, apa saja hak pesangon saya?~~ (dijadwalkan 2026-12-06)
+- ~~Di-PHK sepihak, apa saja hak pesangon saya?~~ (sudah tayang 2026-12-06)
 - Tetangga bangun rumah melewati batas tanah, apa yang bisa dilakukan?
 - Uang dipinjam teman tidak kembali, bisa dipidanakan?
 - Belanja online barang tidak sesuai, apa hak konsumen?
@@ -18,8 +18,8 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 ## Pasal Hari Ini
 - Setahun KUHP & KUHAP baru (2 Jan 2027): 5 perubahan yang paling terasa bagi warga (usulan analisis 2026-12-07)
 - UU Perampasan Aset: kapan berlaku, aset apa yang bisa dirampas, dan cara mengajukan keberatan (usulan analisis 2026-12-07)
-- ~~KUHP baru: pasal unjuk rasa tanpa pemberitahuan, demo bisa dipidana?~~ (dijadwalkan 2026-12-03)
-- ~~PP Tunas: batas usia anak di media sosial, apa kewajiban platform dan orang tua?~~ (dijadwalkan 2026-12-07)
+- ~~KUHP baru: pasal unjuk rasa tanpa pemberitahuan, demo bisa dipidana?~~ (sudah tayang 2026-12-03)
+- ~~PP Tunas: batas usia anak di media sosial, apa kewajiban platform dan orang tua?~~ (sudah tayang 2026-12-07)
 - ~~KUHP baru: pasal penghinaan dan pencemaran nama baik~~ (sudah tayang 2026-11-29)
 - KUHP baru: kumpul kebo dan perzinaan sebagai delik aduan
 - UU Perkawinan: batas usia menikah dan dispensasi kawin
@@ -31,7 +31,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 
 ## Hukum & Syariah
 - ~~Waris: hukum Islam (KHI) vs hukum perdata, mana yang berlaku?~~ (sudah tayang 2026-11-30)
-- ~~Nikah siri: sah agama, tapi apa akibat hukumnya?~~ (dijadwalkan 2026-12-04)
+- ~~Nikah siri: sah agama, tapi apa akibat hukumnya?~~ (sudah tayang 2026-12-04)
 - Harta gono-gini setelah cerai menurut KHI
 - Hibah dan wasiat: batas sepertiga dan aturan hukumnya
 - Bunga bank, riba, dan bank syariah dari sisi hukum
@@ -42,7 +42,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 ## Kupas Kasus Viral (cadangan)
 - UU Perampasan Aset disahkan: bisakah harta dirampas negara tanpa putusan pidana? (usulan analisis 2026-12-07)
 - ~~Isu penyadapan 2026: kapan penyadapan sah menurut hukum, dan apa hak warga?~~ (sudah tayang 2026-12-01)
-- ~~Pengeroyokan pelajar oleh sesama anak: bagaimana hukumnya (UU SPPA)?~~ (dijadwalkan 2026-12-05)
+- ~~Pengeroyokan pelajar oleh sesama anak: bagaimana hukumnya (UU SPPA)?~~ (sudah tayang 2026-12-05)
 - Penipuan berkedok kurir paket (file APK)
 - Debt collector menarik kendaraan di jalan, bolehkah?
 - Rekaman CCTV tetangga diunggah ke medsos, melanggar hukum?
