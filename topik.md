@@ -3,6 +3,7 @@
 Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Hukum → Pasal Hari Ini → Hukum & Syariah → Kupas Kasus Viral. Untuk slot Kupas Kasus Viral, cari isu hukum yang sedang ramai minggu ini; pakai topik cadangan di bawah hanya jika tidak ada yang layak.
 
 ## Tanya Hukum
+- Beli barang/tanah yang ternyata hasil kejahatan orang lain, bisa ikut dirampas negara? (UU Perampasan Aset) (usulan analisis 2026-12-07)
 - ~~Diamankan polisi saat ikut demo, apa hak saya menurut KUHAP baru?~~ (sudah tayang 2026-12-02)
 - ~~Ditagih pinjol ilegal, wajib bayar?~~ (sudah tayang 2026-11-28)
 - ~~Di-PHK sepihak, apa saja hak pesangon saya?~~ (dijadwalkan 2026-12-06)
@@ -15,6 +16,8 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Akun media sosial diretas dan dipakai menipu, siapa yang bertanggung jawab?
 
 ## Pasal Hari Ini
+- Setahun KUHP & KUHAP baru (2 Jan 2027): 5 perubahan yang paling terasa bagi warga (usulan analisis 2026-12-07)
+- UU Perampasan Aset: kapan berlaku, aset apa yang bisa dirampas, dan cara mengajukan keberatan (usulan analisis 2026-12-07)
 - ~~KUHP baru: pasal unjuk rasa tanpa pemberitahuan, demo bisa dipidana?~~ (dijadwalkan 2026-12-03)
 - ~~PP Tunas: batas usia anak di media sosial, apa kewajiban platform dan orang tua?~~ (dijadwalkan 2026-12-07)
 - ~~KUHP baru: pasal penghinaan dan pencemaran nama baik~~ (sudah tayang 2026-11-29)
@@ -37,6 +40,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Anak angkat dalam Islam dan hukum Indonesia
 
 ## Kupas Kasus Viral (cadangan)
+- UU Perampasan Aset disahkan: bisakah harta dirampas negara tanpa putusan pidana? (usulan analisis 2026-12-07)
 - ~~Isu penyadapan 2026: kapan penyadapan sah menurut hukum, dan apa hak warga?~~ (sudah tayang 2026-12-01)
 - ~~Pengeroyokan pelajar oleh sesama anak: bagaimana hukumnya (UU SPPA)?~~ (dijadwalkan 2026-12-05)
 - Penipuan berkedok kurir paket (file APK)
