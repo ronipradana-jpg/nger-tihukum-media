@@ -40,7 +40,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Anak angkat dalam Islam dan hukum Indonesia
 
 ## Kupas Kasus Viral (cadangan)
-- UU Perampasan Aset disahkan: bisakah harta dirampas negara tanpa putusan pidana? (usulan analisis 2026-12-07)
+- ~~UU Perampasan Aset disahkan: bisakah harta dirampas negara tanpa putusan pidana?~~ (sudah tayang 2026-12-09)
 - ~~Isu penyadapan 2026: kapan penyadapan sah menurut hukum, dan apa hak warga?~~ (sudah tayang 2026-12-01)
 - ~~Pengeroyokan pelajar oleh sesama anak: bagaimana hukumnya (UU SPPA)?~~ (sudah tayang 2026-12-05)
 - Penipuan berkedok kurir paket (file APK)
