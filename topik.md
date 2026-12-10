@@ -8,7 +8,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - ~~Ditagih pinjol ilegal, wajib bayar?~~ (sudah tayang 2026-11-28)
 - ~~Di-PHK sepihak, apa saja hak pesangon saya?~~ (sudah tayang 2026-12-06)
 - Tetangga bangun rumah melewati batas tanah, apa yang bisa dilakukan?
-- Uang dipinjam teman tidak kembali, bisa dipidanakan?
+- ~~Uang dipinjam teman tidak kembali, bisa dipidanakan?~~ (sudah tayang 2026-12-10)
 - Belanja online barang tidak sesuai, apa hak konsumen?
 - Kena tilang elektronik (ETLE), cara cek dan bayarnya
 - Beli tanah tanpa sertifikat, apa risikonya?
