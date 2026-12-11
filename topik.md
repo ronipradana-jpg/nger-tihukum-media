@@ -21,7 +21,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - ~~KUHP baru: pasal unjuk rasa tanpa pemberitahuan, demo bisa dipidana?~~ (sudah tayang 2026-12-03)
 - ~~PP Tunas: batas usia anak di media sosial, apa kewajiban platform dan orang tua?~~ (sudah tayang 2026-12-07)
 - ~~KUHP baru: pasal penghinaan dan pencemaran nama baik~~ (sudah tayang 2026-11-29)
-- KUHP baru: kumpul kebo dan perzinaan sebagai delik aduan
+- ~~KUHP baru: kumpul kebo dan perzinaan sebagai delik aduan~~ (sudah tayang 2026-12-11)
 - UU Perkawinan: batas usia menikah dan dispensasi kawin
 - UU PDP: hak Anda atas data pribadi
 - UU ITE: kapan unggahan medsos bisa dipidana
