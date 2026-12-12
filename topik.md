@@ -33,7 +33,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - ~~Waris: hukum Islam (KHI) vs hukum perdata, mana yang berlaku?~~ (sudah tayang 2026-11-30)
 - ~~Nikah siri: sah agama, tapi apa akibat hukumnya?~~ (sudah tayang 2026-12-04)
 - ~~Harta gono-gini setelah cerai menurut KHI~~ (sudah tayang 2026-12-08)
-- Hibah dan wasiat: batas sepertiga dan aturan hukumnya
+- ~~Hibah dan wasiat: batas sepertiga dan aturan hukumnya~~ (sudah tayang 2026-12-12)
 - Bunga bank, riba, dan bank syariah dari sisi hukum
 - Talak di luar pengadilan: sah agama, sah negara?
 - Zakat bisa mengurangi pajak? Aturan zakat sebagai pengurang penghasilan kena pajak
