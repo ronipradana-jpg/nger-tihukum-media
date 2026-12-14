@@ -3,7 +3,7 @@
 Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Hukum → Pasal Hari Ini → Hukum & Syariah → Kupas Kasus Viral. Untuk slot Kupas Kasus Viral, cari isu hukum yang sedang ramai minggu ini; pakai topik cadangan di bawah hanya jika tidak ada yang layak.
 
 ## Tanya Hukum
-- Anak dirundung di sekolah, apa langkah hukum orang tua dan apa kewajiban sekolah? (usulan analisis 2026-12-14)
+- ~~Anak dirundung di sekolah, apa langkah hukum orang tua dan apa kewajiban sekolah?~~ (dibuat 2026-12-14; IG belum terkonfirmasi, perlu unggah manual)
 - Beli barang/tanah yang ternyata hasil kejahatan orang lain, bisa ikut dirampas negara? (UU Perampasan Aset) (usulan analisis 2026-12-07)
 - ~~Diamankan polisi saat ikut demo, apa hak saya menurut KUHAP baru?~~ (sudah tayang 2026-12-02)
 - ~~Ditagih pinjol ilegal, wajib bayar?~~ (sudah tayang 2026-11-28)
