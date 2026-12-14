@@ -3,6 +3,7 @@
 Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Hukum → Pasal Hari Ini → Hukum & Syariah → Kupas Kasus Viral. Untuk slot Kupas Kasus Viral, cari isu hukum yang sedang ramai minggu ini; pakai topik cadangan di bawah hanya jika tidak ada yang layak.
 
 ## Tanya Hukum
+- Anak dirundung di sekolah, apa langkah hukum orang tua dan apa kewajiban sekolah? (usulan analisis 2026-12-14)
 - Beli barang/tanah yang ternyata hasil kejahatan orang lain, bisa ikut dirampas negara? (UU Perampasan Aset) (usulan analisis 2026-12-07)
 - ~~Diamankan polisi saat ikut demo, apa hak saya menurut KUHAP baru?~~ (sudah tayang 2026-12-02)
 - ~~Ditagih pinjol ilegal, wajib bayar?~~ (sudah tayang 2026-11-28)
@@ -16,6 +17,8 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Akun media sosial diretas dan dipakai menipu, siapa yang bertanggung jawab?
 
 ## Pasal Hari Ini
+- Praperadilan: tersangka bisa menggugat penetapan tersangka? Apa saja yang bisa diuji (KUHAP baru) (usulan analisis 2026-12-14)
+- Hari Ibu 22 Desember: hak pekerja perempuan soal cuti melahirkan dan menyusui (UU 4/2024 KIA) (usulan analisis 2026-12-14)
 - Setahun KUHP & KUHAP baru (2 Jan 2027): 5 perubahan yang paling terasa bagi warga (usulan analisis 2026-12-07)
 - UU Perampasan Aset: kapan berlaku, aset apa yang bisa dirampas, dan cara mengajukan keberatan (usulan analisis 2026-12-07)
 - ~~KUHP baru: pasal unjuk rasa tanpa pemberitahuan, demo bisa dipidana?~~ (sudah tayang 2026-12-03)
@@ -40,6 +43,8 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Anak angkat dalam Islam dan hukum Indonesia
 
 ## Kupas Kasus Viral (cadangan)
+- Kasus perundungan siswi SMAN 7 Malang: tersangka dewasa ajukan praperadilan, bagaimana proses hukumnya? (cek perkembangan sebelum tayang) (usulan analisis 2026-12-14)
+- Oknum polisi terlibat narkoba: sanksi pidana dan etik yang berlaku (usulan analisis 2026-12-14)
 - ~~Ikut sebar hoaks kerusuhan, bisa ikut dipidana? (UU ITE Pasal 28 ayat 3, Putusan MK 115/PUU-XXII/2024)~~ (sudah tayang 2026-12-13)
 - ~~UU Perampasan Aset disahkan: bisakah harta dirampas negara tanpa putusan pidana?~~ (sudah tayang 2026-12-09)
 - ~~Isu penyadapan 2026: kapan penyadapan sah menurut hukum, dan apa hak warga?~~ (sudah tayang 2026-12-01)
