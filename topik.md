@@ -50,5 +50,5 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - ~~Isu penyadapan 2026: kapan penyadapan sah menurut hukum, dan apa hak warga?~~ (sudah tayang 2026-12-01)
 - ~~Pengeroyokan pelajar oleh sesama anak: bagaimana hukumnya (UU SPPA)?~~ (sudah tayang 2026-12-05)
 - Penipuan berkedok kurir paket (file APK)
-- Debt collector menarik kendaraan di jalan, bolehkah?
+- ~~Debt collector menarik kendaraan di jalan, bolehkah?~~ (sudah tayang 2026-12-17)
 - Rekaman CCTV tetangga diunggah ke medsos, melanggar hukum?
