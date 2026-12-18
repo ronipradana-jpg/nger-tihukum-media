@@ -22,3 +22,9 @@
 | 2026-12-15 | Pasal Hari Ini | Ditetapkan tersangka, bisa digugat lewat praperadilan? (UU 20/2025 KUHAP Pasal 89, 158, 160, 163) | Reels 32 dtk + musik musik-03 | IG Reels tayang (media id 18392777776225441); TikTok via tugas Chrome 13.25 |
 | 2026-12-16 | Hukum & Syariah | Bunga bank, riba, dan bank syariah dari sisi hukum (UU 21/2008 Pasal 1 angka 12 & Pasal 2; Fatwa MUI) | Reels 32 dtk + musik musik-04 | IG Reels tayang (media id 17951521761365480); TikTok via tugas Chrome 13.25 |
 | 2026-12-17 | Kupas Kasus Viral | Motor ditarik debt collector di jalan, bolehkah? (UU 42/1999 Pasal 15; Putusan MK 18/PUU-XVII/2019 & 2/PUU-XIX/2021; POJK 22/2023) | Reels 32 dtk + musik musik-05 | IG Reels tayang (media id 17888245788549242); TikTok via tugas Chrome 13.25 |
+
+## 2026-12-18 10.00 WIB — Dana Desa (video animasi + wajah)
+- Instagram @nger.tihukum: terbit (Reel, media id 18164779132508734) via Windsor.
+- TikTok @ngertihukum46: diunggah via TikTok Studio di Chrome; status "Content under review" saat dicek.
+- YouTube @DrRoniPradana: dijadwalkan via YouTube Studio, sudah Publik (video id PFO8_mYS1F4). Windsor kena batas 1 upload/hari.
+- File: video/2026-12-18-dana-desa/
