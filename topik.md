@@ -18,7 +18,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 
 ## Pasal Hari Ini
 - ~~Praperadilan: tersangka bisa menggugat penetapan tersangka? Apa saja yang bisa diuji (KUHAP baru)~~ (sudah tayang 2026-12-15)
-- Hari Ibu 22 Desember: hak pekerja perempuan soal cuti melahirkan dan menyusui (UU 4/2024 KIA) (usulan analisis 2026-12-14)
+- ~~Hari Ibu 22 Desember: hak pekerja perempuan soal cuti melahirkan dan menyusui (UU 4/2024 KIA)~~ (sudah tayang 2026-12-20)
 - Setahun KUHP & KUHAP baru (2 Jan 2027): 5 perubahan yang paling terasa bagi warga (usulan analisis 2026-12-07)
 - UU Perampasan Aset: kapan berlaku, aset apa yang bisa dirampas, dan cara mengajukan keberatan (usulan analisis 2026-12-07)
 - ~~KUHP baru: pasal unjuk rasa tanpa pemberitahuan, demo bisa dipidana?~~ (sudah tayang 2026-12-03)
