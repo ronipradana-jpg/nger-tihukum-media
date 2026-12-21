@@ -1,0 +1,464 @@
+{
+ "dur": 42.6,
+ "words": [
+  {
+   "text": "Talak",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "text": "di",
+   "start": 0.36,
+   "end": 0.4
+  },
+  {
+   "text": "luar",
+   "start": 0.48,
+   "end": 0.64
+  },
+  {
+   "text": "pengadilan,",
+   "start": 0.72,
+   "end": 1.6
+  },
+  {
+   "text": "sah",
+   "start": 1.68,
+   "end": 1.92
+  },
+  {
+   "text": "atau",
+   "start": 2.0,
+   "end": 2.2
+  },
+  {
+   "text": "tidak?",
+   "start": 2.24,
+   "end": 2.64
+  },
+  {
+   "text": "Sebagian",
+   "start": 3.12,
+   "end": 3.52
+  },
+  {
+   "text": "ulama",
+   "start": 3.6,
+   "end": 4.0
+  },
+  {
+   "text": "menganggapnya",
+   "start": 4.04,
+   "end": 4.64
+  },
+  {
+   "text": "sah",
+   "start": 4.8,
+   "end": 5.04
+  },
+  {
+   "text": "secara",
+   "start": 5.12,
+   "end": 5.44
+  },
+  {
+   "text": "agama.",
+   "start": 5.52,
+   "end": 6.0
+  },
+  {
+   "text": "Tapi",
+   "start": 6.4,
+   "end": 6.88
+  },
+  {
+   "text": "menurut",
+   "start": 6.96,
+   "end": 7.28
+  },
+  {
+   "text": "hukum",
+   "start": 7.32,
+   "end": 7.52
+  },
+  {
+   "text": "negara,",
+   "start": 7.6,
+   "end": 8.4
+  },
+  {
+   "text": "perceraian",
+   "start": 8.52,
+   "end": 9.04
+  },
+  {
+   "text": "hanya",
+   "start": 9.12,
+   "end": 9.44
+  },
+  {
+   "text": "bisa",
+   "start": 9.52,
+   "end": 9.68
+  },
+  {
+   "text": "dilakukan",
+   "start": 9.76,
+   "end": 10.32
+  },
+  {
+   "text": "di",
+   "start": 10.36,
+   "end": 10.4
+  },
+  {
+   "text": "depan",
+   "start": 10.48,
+   "end": 10.72
+  },
+  {
+   "text": "sidang",
+   "start": 10.8,
+   "end": 11.04
+  },
+  {
+   "text": "pengadilan.",
+   "start": 11.12,
+   "end": 11.84
+  },
+  {
+   "text": "Akibatnya,",
+   "start": 12.32,
+   "end": 13.2
+  },
+  {
+   "text": "kalau",
+   "start": 13.28,
+   "end": 13.44
+  },
+  {
+   "text": "talak",
+   "start": 13.52,
+   "end": 13.84
+  },
+  {
+   "text": "cuma",
+   "start": 13.88,
+   "end": 14.08
+  },
+  {
+   "text": "diucapkan",
+   "start": 14.12,
+   "end": 14.64
+  },
+  {
+   "text": "di",
+   "start": 14.68,
+   "end": 14.72
+  },
+  {
+   "text": "rumah,",
+   "start": 14.8,
+   "end": 15.52
+  },
+  {
+   "text": "perkawinan",
+   "start": 15.6,
+   "end": 16.16
+  },
+  {
+   "text": "belum",
+   "start": 16.28,
+   "end": 16.4
+  },
+  {
+   "text": "putus",
+   "start": 16.48,
+   "end": 16.8
+  },
+  {
+   "text": "secara",
+   "start": 16.88,
+   "end": 17.2
+  },
+  {
+   "text": "hukum.",
+   "start": 17.24,
+   "end": 17.68
+  },
+  {
+   "text": "Di",
+   "start": 18.16,
+   "end": 18.24
+  },
+  {
+   "text": "catatan",
+   "start": 18.32,
+   "end": 18.56
+  },
+  {
+   "text": "negara,",
+   "start": 18.64,
+   "end": 19.36
+  },
+  {
+   "text": "kalian",
+   "start": 19.4,
+   "end": 19.76
+  },
+  {
+   "text": "masih",
+   "start": 19.92,
+   "end": 20.24
+  },
+  {
+   "text": "suami",
+   "start": 20.32,
+   "end": 20.56
+  },
+  {
+   "text": "istri.",
+   "start": 20.64,
+   "end": 21.12
+  },
+  {
+   "text": "Jadi,",
+   "start": 21.68,
+   "end": 22.08
+  },
+  {
+   "text": "suami",
+   "start": 22.32,
+   "end": 22.72
+  },
+  {
+   "text": "ajukan",
+   "start": 22.8,
+   "end": 23.2
+  },
+  {
+   "text": "permohonan",
+   "start": 23.32,
+   "end": 23.68
+  },
+  {
+   "text": "talak",
+   "start": 23.84,
+   "end": 24.16
+  },
+  {
+   "text": "ke",
+   "start": 24.2,
+   "end": 24.24
+  },
+  {
+   "text": "Pengadilan",
+   "start": 24.32,
+   "end": 24.72
+  },
+  {
+   "text": "Agama",
+   "start": 24.8,
+   "end": 25.28
+  },
+  {
+   "text": "di",
+   "start": 25.44,
+   "end": 25.52
+  },
+  {
+   "text": "wilayah",
+   "start": 25.64,
+   "end": 25.92
+  },
+  {
+   "text": "tempat",
+   "start": 26.08,
+   "end": 26.4
+  },
+  {
+   "text": "tinggal",
+   "start": 26.48,
+   "end": 26.72
+  },
+  {
+   "text": "istri.",
+   "start": 26.8,
+   "end": 27.28
+  },
+  {
+   "text": "Istri",
+   "start": 27.76,
+   "end": 28.08
+  },
+  {
+   "text": "juga",
+   "start": 28.133,
+   "end": 28.24
+  },
+  {
+   "text": "bisa",
+   "start": 28.32,
+   "end": 28.56
+  },
+  {
+   "text": "mengajukan",
+   "start": 28.64,
+   "end": 29.04
+  },
+  {
+   "text": "gugatan",
+   "start": 29.12,
+   "end": 29.44
+  },
+  {
+   "text": "cerai",
+   "start": 29.52,
+   "end": 29.76
+  },
+  {
+   "text": "ke",
+   "start": 29.8,
+   "end": 29.84
+  },
+  {
+   "text": "sana.",
+   "start": 29.92,
+   "end": 30.32
+  },
+  {
+   "text": "Dasar",
+   "start": 30.8,
+   "end": 31.04
+  },
+  {
+   "text": "hukumnya:",
+   "start": 31.08,
+   "end": 31.84
+  },
+  {
+   "text": "Undang-Undang",
+   "start": 32.08,
+   "end": 32.64
+  },
+  {
+   "text": "Perkawinan",
+   "start": 32.72,
+   "end": 33.36
+  },
+  {
+   "text": "Pasal",
+   "start": 33.44,
+   "end": 33.84
+  },
+  {
+   "text": "39",
+   "start": 33.92,
+   "end": 34.08
+  },
+  {
+   "text": "ayat",
+   "start": 34.16,
+   "end": 35.04
+  },
+  {
+   "text": "1,",
+   "start": 35.12,
+   "end": 35.68
+  },
+  {
+   "text": "dan",
+   "start": 35.92,
+   "end": 36.08
+  },
+  {
+   "text": "Kompilasi",
+   "start": 36.16,
+   "end": 36.72
+  },
+  {
+   "text": "Hukum",
+   "start": 36.76,
+   "end": 36.96
+  },
+  {
+   "text": "Islam",
+   "start": 37.04,
+   "end": 37.44
+  },
+  {
+   "text": "Pasal",
+   "start": 37.52,
+   "end": 37.84
+  },
+  {
+   "text": "129.",
+   "start": 38.0,
+   "end": 39.84
+  },
+  {
+   "text": "Ikuti",
+   "start": 39.92,
+   "end": 40.16
+  },
+  {
+   "text": "nger",
+   "start": 40.24,
+   "end": 40.32
+  },
+  {
+   "text": "tihukum,",
+   "start": 40.36,
+   "end": 40.8
+  },
+  {
+   "text": "ya.",
+   "start": 40.92,
+   "end": 41.28
+  }
+ ],
+ "scenes": [
+  {
+   "s": 0,
+   "e": 3.0,
+   "c1": "#7B2FF7",
+   "c2": "#00B4D8",
+   "html": "<span class=\"tag\">HUKUM &amp; SYARIAH</span>\n  <div style=\"margin-bottom:40px;align-self:flex-start\" data-spin><div class=\"ic\" style=\"background:rgba(255,255,255,.22);width:170px;height:170px\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"14\" r=\"6\"/><circle cx=\"15\" cy=\"14\" r=\"6\"/><path d=\"M10 4l2 2 2-2\"/></svg></div></div>\n  <h1>Talak di luar pengadilan, <span class=\"y\">sah atau tidak?</span></h1>"
+  },
+  {
+   "s": 3.0,
+   "e": 12.2,
+   "c1": "#06D6A0",
+   "c2": "#3A0CA3",
+   "html": "<h2 data-at=\"3.1\">Dua sudut <span class=\"y\">pandang</span></h2>\n  <div class=\"card row\" data-at=\"3.4\"><div class=\"ic\" style=\"background:#2EC4B6\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 21V12a8 6 0 0116 0v9zM12 3v3M2 21h20M10 21v-4a2 2 0 014 0v4\"/></svg></div><p>Agama: sebagian ulama menganggap <b class=\"y\">sah</b></p></div>\n  <div class=\"card row\" data-at=\"6.9\"><div class=\"ic\" style=\"background:#FF4D8D\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 21h18\"/></svg></div><p>Negara: cerai hanya di <b class=\"y\">sidang pengadilan</b></p></div>"
+  },
+  {
+   "s": 12.2,
+   "e": 21.5,
+   "c1": "#FF7A00",
+   "c2": "#D00060",
+   "html": "<h2 data-at=\"12.3\">Kalau cuma <span class=\"y\">di rumah?</span></h2>\n  <div style=\"display:flex;align-items:center;gap:30px;margin-bottom:46px\">\n   <div data-at=\"14.8\"><div class=\"ic\" style=\"background:rgba(255,255,255,.25);width:170px;height:170px\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 11l9-7 9 7v9a1 1 0 01-1 1H4a1 1 0 01-1-1z\"/><path d=\"M9 21v-6h6v6\"/></svg></div></div>\n   <div data-at=\"16.3\"><div class=\"ic\" style=\"background:#12161F;width:120px;height:120px\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></div></div>\n   <p data-at=\"16.3\" style=\"font-family:PX;font-size:64px;line-height:1.1\">Belum <span class=\"y\">putus</span> secara hukum</p></div>\n  <div class=\"card row\" data-at=\"18.3\"><div class=\"ic\" style=\"background:#7B2FF7\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"3\"/><circle cx=\"8\" cy=\"12\" r=\"2.5\"/><path d=\"M13 10h6M13 14h4\"/></svg></div><p>Di catatan negara, masih <b class=\"y\">suami istri</b></p></div>"
+  },
+  {
+   "s": 21.5,
+   "e": 30.6,
+   "c1": "#0057B8",
+   "c2": "#5A189A",
+   "html": "<h2 data-at=\"21.6\">Jalur <span class=\"y\">yang benar</span></h2>\n  <div class=\"card row\" data-at=\"22.4\"><div class=\"ic\" style=\"background:#FF4D8D;font-family:PX;font-size:64px\">1</div><p>Suami: <b class=\"y\">permohonan talak</b> ke Pengadilan Agama</p></div>\n  <div class=\"card row\" data-at=\"25.5\"><div class=\"ic\" style=\"background:#7B2FF7\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 21h18\"/></svg></div><p>Di wilayah <b class=\"y\">tempat tinggal istri</b></p></div>\n  <div class=\"card row\" data-at=\"27.8\"><div class=\"ic\" style=\"background:#FF7A00;font-family:PX;font-size:64px\">2</div><p>Istri: <b class=\"y\">gugatan cerai</b> ke sana</p></div>"
+  },
+  {
+   "s": 30.6,
+   "e": 39.88,
+   "c1": "#3A0CA3",
+   "c2": "#0B1D51",
+   "html": "<div data-at=\"30.8\" style=\"display:flex;justify-content:center;margin-bottom:40px\"><div data-spin><div class=\"ic\" style=\"background:#F5B700;width:190px;height:190px\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v18M7 21h10M5 7h14M5 7l-3 7a3.5 3.5 0 006 0zM19 7l-3 7a3.5 3.5 0 006 0z\"/></svg></div></div></div>\n  <div class=\"card\" data-at=\"31.1\" style=\"text-align:center\"><p style=\"font-size:38px;letter-spacing:4px;opacity:.85\">DASAR HUKUM</p>\n  <div data-at=\"32.1\" style=\"font-family:PX;font-weight:800;font-size:62px;line-height:1.15;margin:22px 0\" class=\"y\">UU Perkawinan<br>Pasal 39 ayat (1)</div>\n  <div data-at=\"36.2\" style=\"font-family:PX;font-weight:800;font-size:56px;line-height:1.15\">Kompilasi Hukum Islam<br>Pasal 129</div></div>"
+  },
+  {
+   "s": 39.88,
+   "e": 42.6,
+   "c1": "#FF3D7F",
+   "c2": "#7B2FF7",
+   "html": "<div style=\"text-align:center\">\n  <div data-at=\"39.9\" style=\"display:flex;justify-content:center;margin-bottom:30px\"><div data-spin><div class=\"ic\" style=\"background:rgba(255,255,255,.25);width:170px;height:170px\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12.5l4.5 4.5L19 7\"/></svg></div></div></div>\n  <h1 data-at=\"40.0\" style=\"font-size:84px\">Urus lewat<br><span class=\"y\">pengadilan.</span></h1>\n  <p data-at=\"40.2\" style=\"font-family:PX;font-size:62px;margin-top:40px\">Ikuti <span class=\"y\">@nger.tihukum</span></p>\n  <p data-at=\"40.5\" style=\"font-size:40px;margin-top:30px;opacity:.9\">Informasi umum, bukan nasihat hukum.</p></div>"
+  }
+ ]
+}
