@@ -1,0 +1,579 @@
+{
+ "dur": 50.6,
+ "words": [
+  {
+   "text": "Cuti",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "text": "melahirkan,",
+   "start": 0.32,
+   "end": 1.04
+  },
+  {
+   "text": "bisa",
+   "start": 1.36,
+   "end": 1.573
+  },
+  {
+   "text": "sampai",
+   "start": 1.6,
+   "end": 1.88
+  },
+  {
+   "text": "enam",
+   "start": 1.92,
+   "end": 2.12
+  },
+  {
+   "text": "bulan?",
+   "start": 2.16,
+   "end": 2.56
+  },
+  {
+   "text": "Bisa.",
+   "start": 2.64,
+   "end": 3.6
+  },
+  {
+   "text": "Menurut",
+   "start": 4.08,
+   "end": 4.4
+  },
+  {
+   "text": "Undang-Undang",
+   "start": 4.48,
+   "end": 4.96
+  },
+  {
+   "text": "Kesejahteraan",
+   "start": 5.04,
+   "end": 5.68
+  },
+  {
+   "text": "Ibu",
+   "start": 5.76,
+   "end": 6.0
+  },
+  {
+   "text": "dan",
+   "start": 6.08,
+   "end": 6.16
+  },
+  {
+   "text": "Anak,",
+   "start": 6.24,
+   "end": 6.96
+  },
+  {
+   "text": "cuti",
+   "start": 7.08,
+   "end": 7.24
+  },
+  {
+   "text": "melahirkan",
+   "start": 7.28,
+   "end": 7.92
+  },
+  {
+   "text": "paling",
+   "start": 8.08,
+   "end": 8.48
+  },
+  {
+   "text": "singkat",
+   "start": 8.56,
+   "end": 8.96
+  },
+  {
+   "text": "tiga",
+   "start": 9.04,
+   "end": 9.2
+  },
+  {
+   "text": "bulan,",
+   "start": 9.28,
+   "end": 10.0
+  },
+  {
+   "text": "dan",
+   "start": 10.08,
+   "end": 10.32
+  },
+  {
+   "text": "bisa",
+   "start": 10.4,
+   "end": 10.56
+  },
+  {
+   "text": "ditambah",
+   "start": 10.64,
+   "end": 11.04
+  },
+  {
+   "text": "tiga",
+   "start": 11.12,
+   "end": 11.28
+  },
+  {
+   "text": "bulan",
+   "start": 11.36,
+   "end": 11.6
+  },
+  {
+   "text": "lagi,",
+   "start": 11.68,
+   "end": 12.24
+  },
+  {
+   "text": "bila",
+   "start": 12.28,
+   "end": 12.56
+  },
+  {
+   "text": "ada",
+   "start": 12.64,
+   "end": 12.72
+  },
+  {
+   "text": "kondisi",
+   "start": 12.8,
+   "end": 13.12
+  },
+  {
+   "text": "khusus",
+   "start": 13.2,
+   "end": 13.6
+  },
+  {
+   "text": "dengan",
+   "start": 13.68,
+   "end": 13.92
+  },
+  {
+   "text": "surat",
+   "start": 14.0,
+   "end": 14.24
+  },
+  {
+   "text": "keterangan",
+   "start": 14.32,
+   "end": 14.72
+  },
+  {
+   "text": "dokter.",
+   "start": 14.76,
+   "end": 15.2
+  },
+  {
+   "text": "Selama",
+   "start": 15.68,
+   "end": 16.0
+  },
+  {
+   "text": "cuti,",
+   "start": 16.16,
+   "end": 16.72
+  },
+  {
+   "text": "upah",
+   "start": 16.8,
+   "end": 17.12
+  },
+  {
+   "text": "dibayar",
+   "start": 17.16,
+   "end": 17.52
+  },
+  {
+   "text": "penuh",
+   "start": 17.6,
+   "end": 17.92
+  },
+  {
+   "text": "untuk",
+   "start": 18.0,
+   "end": 18.24
+  },
+  {
+   "text": "bulan",
+   "start": 18.32,
+   "end": 18.48
+  },
+  {
+   "text": "pertama",
+   "start": 18.56,
+   "end": 19.04
+  },
+  {
+   "text": "sampai",
+   "start": 19.12,
+   "end": 19.44
+  },
+  {
+   "text": "keempat,",
+   "start": 19.52,
+   "end": 20.32
+  },
+  {
+   "text": "lalu",
+   "start": 20.36,
+   "end": 20.72
+  },
+  {
+   "text": "tujuh",
+   "start": 20.88,
+   "end": 21.12
+  },
+  {
+   "text": "puluh",
+   "start": 21.2,
+   "end": 21.32
+  },
+  {
+   "text": "lima",
+   "start": 21.36,
+   "end": 21.52
+  },
+  {
+   "text": "persen",
+   "start": 21.6,
+   "end": 21.92
+  },
+  {
+   "text": "untuk",
+   "start": 22.08,
+   "end": 22.24
+  },
+  {
+   "text": "bulan",
+   "start": 22.32,
+   "end": 22.56
+  },
+  {
+   "text": "kelima",
+   "start": 22.64,
+   "end": 23.04
+  },
+  {
+   "text": "dan",
+   "start": 23.2,
+   "end": 23.36
+  },
+  {
+   "text": "keenam.",
+   "start": 23.44,
+   "end": 24.24
+  },
+  {
+   "text": "Dan",
+   "start": 24.32,
+   "end": 24.48
+  },
+  {
+   "text": "ibu",
+   "start": 24.56,
+   "end": 24.72
+  },
+  {
+   "text": "yang",
+   "start": 24.8,
+   "end": 24.88
+  },
+  {
+   "text": "cuti,",
+   "start": 24.96,
+   "end": 25.56
+  },
+  {
+   "text": "tidak",
+   "start": 25.68,
+   "end": 26.08
+  },
+  {
+   "text": "boleh",
+   "start": 26.16,
+   "end": 26.52
+  },
+  {
+   "text": "di-PHK.",
+   "start": 26.56,
+   "end": 27.28
+  },
+  {
+   "text": "Ibu",
+   "start": 27.68,
+   "end": 27.92
+  },
+  {
+   "text": "juga",
+   "start": 28.0,
+   "end": 28.16
+  },
+  {
+   "text": "berhak",
+   "start": 28.24,
+   "end": 28.56
+  },
+  {
+   "text": "menyusui",
+   "start": 28.64,
+   "end": 29.12
+  },
+  {
+   "text": "di",
+   "start": 29.2,
+   "end": 29.28
+  },
+  {
+   "text": "waktu",
+   "start": 29.36,
+   "end": 29.52
+  },
+  {
+   "text": "kerja.",
+   "start": 29.6,
+   "end": 30.28
+  },
+  {
+   "text": "Suami",
+   "start": 30.56,
+   "end": 30.96
+  },
+  {
+   "text": "berhak",
+   "start": 31.04,
+   "end": 31.36
+  },
+  {
+   "text": "cuti",
+   "start": 31.44,
+   "end": 31.72
+  },
+  {
+   "text": "mendampingi,",
+   "start": 31.76,
+   "end": 32.72
+  },
+  {
+   "text": "dua",
+   "start": 32.8,
+   "end": 32.92
+  },
+  {
+   "text": "hari,",
+   "start": 32.96,
+   "end": 33.6
+  },
+  {
+   "text": "bisa",
+   "start": 33.68,
+   "end": 33.84
+  },
+  {
+   "text": "ditambah",
+   "start": 33.96,
+   "end": 34.4
+  },
+  {
+   "text": "hingga",
+   "start": 34.48,
+   "end": 34.8
+  },
+  {
+   "text": "tiga",
+   "start": 34.96,
+   "end": 35.2
+  },
+  {
+   "text": "hari.",
+   "start": 35.28,
+   "end": 35.92
+  },
+  {
+   "text": "Kalau",
+   "start": 36.0,
+   "end": 36.16
+  },
+  {
+   "text": "haknya",
+   "start": 36.2,
+   "end": 36.48
+  },
+  {
+   "text": "ditolak,",
+   "start": 36.6,
+   "end": 37.28
+  },
+  {
+   "text": "laporkan",
+   "start": 37.36,
+   "end": 37.92
+  },
+  {
+   "text": "ke",
+   "start": 37.96,
+   "end": 38.0
+  },
+  {
+   "text": "Dinas",
+   "start": 38.04,
+   "end": 38.32
+  },
+  {
+   "text": "Tenaga",
+   "start": 38.36,
+   "end": 38.56
+  },
+  {
+   "text": "Kerja",
+   "start": 38.64,
+   "end": 38.96
+  },
+  {
+   "text": "setempat.",
+   "start": 39.04,
+   "end": 39.92
+  },
+  {
+   "text": "Dasar",
+   "start": 40.0,
+   "end": 40.16
+  },
+  {
+   "text": "hukumnya:",
+   "start": 40.24,
+   "end": 41.12
+  },
+  {
+   "text": "Undang-Undang",
+   "start": 41.2,
+   "end": 41.76
+  },
+  {
+   "text": "Nomor",
+   "start": 41.84,
+   "end": 42.0
+  },
+  {
+   "text": "4",
+   "start": 42.08,
+   "end": 42.32
+  },
+  {
+   "text": "Tahun",
+   "start": 42.48,
+   "end": 42.8
+  },
+  {
+   "text": "2024,",
+   "start": 42.88,
+   "end": 44.24
+  },
+  {
+   "text": "Pasal",
+   "start": 44.32,
+   "end": 44.56
+  },
+  {
+   "text": "4",
+   "start": 44.68,
+   "end": 44.88
+  },
+  {
+   "text": "dan",
+   "start": 45.12,
+   "end": 45.28
+  },
+  {
+   "text": "Pasal",
+   "start": 45.36,
+   "end": 45.6
+  },
+  {
+   "text": "5.",
+   "start": 45.68,
+   "end": 46.48
+  },
+  {
+   "text": "Selamat",
+   "start": 46.56,
+   "end": 46.88
+  },
+  {
+   "text": "Hari",
+   "start": 46.92,
+   "end": 47.04
+  },
+  {
+   "text": "Ibu.",
+   "start": 47.12,
+   "end": 47.92
+  },
+  {
+   "text": "Ikuti",
+   "start": 48.0,
+   "end": 48.24
+  },
+  {
+   "text": "nger",
+   "start": 48.32,
+   "end": 48.4
+  },
+  {
+   "text": "tihukum,",
+   "start": 48.44,
+   "end": 48.88
+  },
+  {
+   "text": "ya.",
+   "start": 49.0,
+   "end": 49.36
+  }
+ ],
+ "scenes": [
+  {
+   "s": 0,
+   "e": 2.6,
+   "c1": "#FF3D7F",
+   "c2": "#7B2FF7",
+   "html": "<span class=\"tag\">PASAL HARI INI</span>\n  <div style=\"margin-bottom:40px\" data-spin><div class=\"ic\" style=\"width:170px;height:170px\" style=\"background:rgba(255,255,255,.22)\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M9 8h.01M15 8h.01M10 10.5c1 .8 3 .8 4 0\"/><path d=\"M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7\"/></svg></div></div>\n  <h1>Cuti melahirkan bisa <span class=\"y\">sampai 6 bulan?</span></h1>"
+  },
+  {
+   "s": 2.6,
+   "e": 15.4,
+   "c1": "#00B4D8",
+   "c2": "#3A0CA3",
+   "html": "<span class=\"tag\" data-at=\"2.7\">JAWABAN SINGKAT</span>\n  <h2 data-at=\"2.9\">Bisa, menurut <span class=\"y\">UU KIA</span></h2>\n  <div style=\"display:flex;align-items:center;gap:26px;margin:10px 0 40px\">\n    <div class=\"card\" data-at=\"9.0\" style=\"text-align:center;padding:30px 40px\"><div class=\"big y\">3</div><p style=\"font-size:42px\">bulan</p></div>\n    <div class=\"big\" data-at=\"10.3\" style=\"font-size:140px\">+</div>\n    <div class=\"card\" data-at=\"11.1\" style=\"text-align:center;padding:30px 40px\"><div class=\"big y\">3</div><p style=\"font-size:42px\">bulan</p></div>\n  </div>\n  <div class=\"row\" data-at=\"12.6\"><div class=\"ic\" style=\"background:#FF4D8D\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"3\"/><path d=\"M3 10h18M8 3v4M16 3v4\"/></svg></div><p>Tambahan bila ada <span class=\"y\">kondisi khusus</span> + surat dokter</p></div>"
+  },
+  {
+   "s": 15.4,
+   "e": 27.4,
+   "c1": "#FF7A00",
+   "c2": "#D00060",
+   "html": "<h2 data-at=\"15.6\">Upah <span class=\"y\">selama cuti</span></h2>\n  <div class=\"card\" data-at=\"16.2\" style=\"display:flex;gap:18px;align-items:flex-end;padding:36px 36px 26px\"><div style=\"flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:460px\"><div style=\"font-family:PX;font-size:40px;margin-bottom:10px\" data-at=\"16.95\">100%</div><div data-bar=\"100\" data-from=\"16.95\" style=\"width:100%;border-radius:22px 22px 8px 8px;background:#FFE14D;box-shadow:0 10px 24px rgba(0,0,0,.25)\"></div><div style=\"font-family:PX;font-size:42px;margin-top:14px\">B1</div></div><div style=\"flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:460px\"><div style=\"font-family:PX;font-size:40px;margin-bottom:10px\" data-at=\"17.10\">100%</div><div data-bar=\"100\" data-from=\"17.10\" style=\"width:100%;border-radius:22px 22px 8px 8px;background:#FFE14D;box-shadow:0 10px 24px rgba(0,0,0,.25)\"></div><div style=\"font-family:PX;font-size:42px;margin-top:14px\">B2</div></div><div style=\"flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:460px\"><div style=\"font-family:PX;font-size:40px;margin-bottom:10px\" data-at=\"17.25\">100%</div><div data-bar=\"100\" data-from=\"17.25\" style=\"width:100%;border-radius:22px 22px 8px 8px;background:#FFE14D;box-shadow:0 10px 24px rgba(0,0,0,.25)\"></div><div style=\"font-family:PX;font-size:42px;margin-top:14px\">B3</div></div><div style=\"flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:460px\"><div style=\"font-family:PX;font-size:40px;margin-bottom:10px\" data-at=\"17.40\">100%</div><div data-bar=\"100\" data-from=\"17.40\" style=\"width:100%;border-radius:22px 22px 8px 8px;background:#FFE14D;box-shadow:0 10px 24px rgba(0,0,0,.25)\"></div><div style=\"font-family:PX;font-size:42px;margin-top:14px\">B4</div></div><div style=\"flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:460px\"><div style=\"font-family:PX;font-size:40px;margin-bottom:10px\" data-at=\"21.75\">75%</div><div data-bar=\"75\" data-from=\"21.75\" style=\"width:100%;border-radius:22px 22px 8px 8px;background:#fff;box-shadow:0 10px 24px rgba(0,0,0,.25)\"></div><div style=\"font-family:PX;font-size:42px;margin-top:14px\">B5</div></div><div style=\"flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:460px\"><div style=\"font-family:PX;font-size:40px;margin-bottom:10px\" data-at=\"21.90\">75%</div><div data-bar=\"75\" data-from=\"21.90\" style=\"width:100%;border-radius:22px 22px 8px 8px;background:#fff;box-shadow:0 10px 24px rgba(0,0,0,.25)\"></div><div style=\"font-family:PX;font-size:42px;margin-top:14px\">B6</div></div></div>\n  <div class=\"row\" data-at=\"24.4\" style=\"margin-top:44px\"><div class=\"ic\" style=\"background:#2EC4B6\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/></svg></div><p style=\"font-family:PX;font-size:60px\">Tidak boleh <span class=\"y\">di-PHK!</span></p></div>"
+  },
+  {
+   "s": 27.4,
+   "e": 39.96,
+   "c1": "#06D6A0",
+   "c2": "#118AB2",
+   "html": "<h2 data-at=\"27.5\">Hak <span class=\"y\">lainnya</span></h2>\n  <div class=\"card row\" data-at=\"27.7\"><div class=\"ic\" style=\"background:#FF4D8D\"><svg viewBox=\"0 0 24 24\" fill=\"#fff\"><path d=\"M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z\"/></svg></div><p>Menyusui di <b class=\"y\">waktu kerja</b></p></div>\n  <div class=\"card row\" data-at=\"30.6\"><div class=\"ic\" style=\"background:#7B2FF7\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\"><circle cx=\"8\" cy=\"8\" r=\"3.5\"/><circle cx=\"17\" cy=\"9\" r=\"2.8\"/><path d=\"M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.5c3.5-.6 7 1.6 7 5.5\"/></svg></div><p>Suami cuti <b class=\"y\">2 hari</b>, bisa <b class=\"y\">+3 hari</b></p></div>\n  <div class=\"card row\" data-at=\"36.0\"><div class=\"ic\" style=\"background:#FF7A00\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 11v3a1 1 0 001 1h3l6 4V6L7 10H4a1 1 0 00-1 1z\"/><path d=\"M17 9a4 4 0 010 6M20 6a8 8 0 010 12\"/></svg></div><p>Ditolak? Lapor ke <b class=\"y\">Disnaker</b></p></div>"
+  },
+  {
+   "s": 39.96,
+   "e": 46.52,
+   "c1": "#3A0CA3",
+   "c2": "#0B1D51",
+   "html": "<div data-at=\"40.1\" style=\"display:flex;justify-content:center;margin-bottom:40px\"><div data-spin><div class=\"ic\" style=\"width:190px;height:190px;background:#F5B700\" style=\"background:#F5B700\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v18M7 21h10M5 7h14M5 7l-3 7a3.5 3.5 0 006 0zM19 7l-3 7a3.5 3.5 0 006 0z\"/></svg></div></div></div>\n  <div class=\"card\" data-at=\"40.4\" style=\"text-align:center\"><p style=\"font-size:38px;letter-spacing:4px;opacity:.85\">DASAR HUKUM</p>\n  <div style=\"font-family:PX;font-weight:800;font-size:70px;line-height:1.15;margin:20px 0\" class=\"y\">UU 4/2024<br>tentang KIA</div>\n  <p data-at=\"44.3\" style=\"font-family:PX;font-size:58px\">Pasal 4 &amp; Pasal 5</p></div>"
+  },
+  {
+   "s": 46.52,
+   "e": 50.6,
+   "c1": "#FF3D7F",
+   "c2": "#FF9E00",
+   "html": "<div style=\"text-align:center\">\n  <div data-at=\"46.6\" style=\"display:flex;justify-content:center;margin-bottom:30px\"><div data-spin><div class=\"ic\" style=\"width:180px;height:180px\" style=\"background:rgba(255,255,255,.25)\"><svg viewBox=\"0 0 24 24\" fill=\"#fff\"><path d=\"M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z\"/></svg></div></div></div>\n  <h1 data-at=\"46.7\" style=\"font-size:92px\">Selamat<br>Hari Ibu!</h1>\n  <p data-at=\"48.0\" style=\"font-family:PX;font-size:62px;margin-top:40px\">Ikuti <span class=\"y\">@nger.tihukum</span></p>\n  <p data-at=\"48.4\" style=\"font-size:40px;margin-top:30px;opacity:.9\">Informasi umum, bukan nasihat hukum.</p></div>"
+  }
+ ]
+}
