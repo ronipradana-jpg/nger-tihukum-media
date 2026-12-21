@@ -40,7 +40,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - ~~Harta gono-gini setelah cerai menurut KHI~~ (sudah tayang 2026-12-08)
 - ~~Hibah dan wasiat: batas sepertiga dan aturan hukumnya~~ (sudah tayang 2026-12-12)
 - ~~Bunga bank, riba, dan bank syariah dari sisi hukum~~ (sudah tayang 2026-12-16)
-- Talak di luar pengadilan: sah agama, sah negara?
+- ~~Talak di luar pengadilan: sah agama, sah negara?~~ (sudah tayang 2026-12-21)
 - Zakat bisa mengurangi pajak? Aturan zakat sebagai pengurang penghasilan kena pajak
 - Anak angkat dalam Islam dan hukum Indonesia
 
