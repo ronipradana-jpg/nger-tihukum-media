@@ -3,6 +3,7 @@
 Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Hukum → Pasal Hari Ini → Hukum & Syariah → Kupas Kasus Viral. Untuk slot Kupas Kasus Viral, cari isu hukum yang sedang ramai minggu ini; pakai topik cadangan di bawah hanya jika tidak ada yang layak.
 
 ## Tanya Hukum
+- Libur Nataru: penerbangan delay atau dibatalkan, apa hak kompensasi penumpang? (usulan analisis 2026-12-21)
 - ~~Anak dirundung di sekolah, apa langkah hukum orang tua dan apa kewajiban sekolah?~~ (dibuat 2026-12-14; IG belum terkonfirmasi, perlu unggah manual)
 - Beli barang/tanah yang ternyata hasil kejahatan orang lain, bisa ikut dirampas negara? (UU Perampasan Aset) (usulan analisis 2026-12-07)
 - ~~Diamankan polisi saat ikut demo, apa hak saya menurut KUHAP baru?~~ (sudah tayang 2026-12-02)
@@ -17,6 +18,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Akun media sosial diretas dan dipakai menipu, siapa yang bertanggung jawab?
 
 ## Pasal Hari Ini
+- Menyimpan senjata api tanpa izin, apa ancaman pidananya? (cek pasal sebelum tayang) (usulan analisis 2026-12-21)
 - ~~Praperadilan: tersangka bisa menggugat penetapan tersangka? Apa saja yang bisa diuji (KUHAP baru)~~ (sudah tayang 2026-12-15)
 - ~~Hari Ibu 22 Desember: hak pekerja perempuan soal cuti melahirkan dan menyusui (UU 4/2024 KIA)~~ (sudah tayang 2026-12-20)
 - Setahun KUHP & KUHAP baru (2 Jan 2027): 5 perubahan yang paling terasa bagi warga (usulan analisis 2026-12-07)
@@ -43,6 +45,8 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Anak angkat dalam Islam dan hukum Indonesia
 
 ## Kupas Kasus Viral (cadangan)
+- Anggota Polri jadi tersangka: beda sidang etik (PTDH) dan proses pidana (usulan analisis 2026-12-21)
+- OTT korupsi pengadaan dan "commitment fee": kenapa pemberi suap juga dijerat? (UU Tipikor) (usulan analisis 2026-12-21)
 - Kasus perundungan siswi SMAN 7 Malang: tersangka dewasa ajukan praperadilan, bagaimana proses hukumnya? (cek perkembangan sebelum tayang) (usulan analisis 2026-12-14)
 - Oknum polisi terlibat narkoba: sanksi pidana dan etik yang berlaku (usulan analisis 2026-12-14)
 - ~~Ikut sebar hoaks kerusuhan, bisa ikut dipidana? (UU ITE Pasal 28 ayat 3, Putusan MK 115/PUU-XXII/2024)~~ (sudah tayang 2026-12-13)
