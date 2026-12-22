@@ -1,8 +1,8 @@
 # Bank Topik nger.tihukum
 
-Mulai 24 Des 2026 (perintah Pak Roni): satu video per hari, bidang bergilir. Pilar lama (Tanya Hukum, Pasal Hari Ini, Hukum & Syariah, Kupas Kasus Viral) tidak dipakai lagi sebagai urutan.
+Mulai 24 Des 2026 (perintah Pak Roni): satu video per hari, format diorama 3D, sepuluh kelompok topik bergilir (enam bidang hukum + empat pilar lama).
 
-**Urutan:** Agraria → Pidana → Perdata → HTN → HAN → Sejarah Hukum → kembali ke Agraria. 24 Des 2026 = Pidana (23 Des sudah topik tanah). Ambil topik teratas yang belum dicoret di bidang hari itu dan belum ada di `log.md`. Isu yang sedang ramai boleh didahulukan bila masuk bidang hari itu.
+**Urutan:** Pidana → Hukum & Syariah → Perdata → Kupas Kasus Viral → HTN → Tanya Hukum → HAN → Pasal Hari Ini → Sejarah Hukum → Agraria → kembali ke Pidana. 24 Des 2026 = Pidana. Ambil topik teratas yang belum dicoret di kelompok hari itu dan belum ada di `log.md`. Khusus Kupas Kasus Viral: cari dulu isu hukum yang ramai minggu ini, pakai cadangan hanya bila tidak ada yang layak.
 
 Semua topik di bawah baru ide. Pasal, tahun, dan nama WAJIB diverifikasi dari sumber resmi sebelum dibuat.
 
@@ -36,7 +36,6 @@ Semua topik di bawah baru ide. Pasal, tahun, dan nama WAJIB diverifikasi dari su
 - Uang muka (DP) hangus kalau batal beli?
 - Jadi penjamin utang teman, apa risikonya?
 - Rekaman CCTV tetangga diunggah ke medsos, melanggar hukum?
-- Anak angkat: hak warisnya bagaimana?
 - Perjanjian pranikah, masih bisa dibuat setelah menikah?
 
 ## HTN
@@ -72,8 +71,41 @@ Seluruh Indonesia, sesekali Sumatera Utara. Sudah pernah dibuat, JANGAN diulang:
 - Sumpah Pocong dan sumpah pemutus dalam pembuktian
 - Undang-Undang Simbur Cahaya di Palembang
 
-## Arsip pilar lama
-Hanya untuk catatan yang sudah tayang. Jangan ambil topik dari sini.
+## Hukum & Syariah
+- Anak angkat dalam Islam dan hukum Indonesia
+- Zakat bisa mengurangi pajak? Aturan zakat sebagai pengurang penghasilan kena pajak
+- Wakaf tanah: bolehkah diambil lagi oleh keluarga?
+- Poligami: apa syaratnya menurut undang-undang?
+- Mahar dan harta bawaan: milik siapa setelah menikah?
+- Nafkah anak setelah cerai: sampai kapan ayah wajib memberi?
+- Ahli waris beda agama: apa kata KHI dan putusan pengadilan?
+- Umrah mandiri: apa perlindungan hukumnya?
+
+## Kupas Kasus Viral (cadangan)
+Netral dan edukatif. Jangan menyebut seseorang bersalah sebelum putusan tetap, dan jangan menyebar identitas anak.
+- Anggota Polri jadi tersangka: beda sidang etik (PTDH) dan proses pidana (usulan analisis 2026-12-21)
+- Kasus perundungan siswi SMAN 7 Malang: tersangka dewasa ajukan praperadilan, bagaimana proses hukumnya? (cek perkembangan sebelum tayang) (usulan analisis 2026-12-14)
+- Oknum polisi terlibat narkoba: sanksi pidana dan etik yang berlaku (usulan analisis 2026-12-14)
+- Merekam orang di tempat umum lalu diviralkan, bolehkah?
+
+## Tanya Hukum
+Utamakan pertanyaan nyata dari komentar pengikut.
+- Beli barang atau tanah yang ternyata hasil kejahatan orang lain, bisa ikut dirampas negara? (UU Perampasan Aset) (usulan analisis 2026-12-07)
+- Ijazah ditahan perusahaan, boleh atau tidak?
+- Kos-kosan menolak mengembalikan uang jaminan, harus apa?
+- Dipanggil polisi sebagai saksi, wajib datang?
+- Tetangga memutar musik keras tiap malam, bisa dilaporkan?
+
+## Pasal Hari Ini
+Satu pasal, satu cerita.
+- UU Perkawinan: batas usia menikah dan dispensasi kawin
+- UU PDP: hak Anda atas data pribadi
+- UU Ketenagakerjaan: aturan kontrak PKWT (cek UU 27/2026)
+- UU Perampasan Aset: kapan berlaku dan cara mengajukan keberatan (usulan analisis 2026-12-07)
+- Pasal 1365 KUHPerdata: merugikan orang lain wajib mengganti
+
+## Sudah tayang
+Hanya catatan. Jangan ambil topik dari sini.
 
 - Beli tanah cuma pakai kuitansi, bisa balik nama? (PP 24/1997 Pasal 37 ayat (1)) (dijadwalkan 2026-12-23)
 - ~~Anak dirundung di sekolah, apa langkah hukum orang tua dan apa kewajiban sekolah?~~ (dibuat 2026-12-14; IG belum terkonfirmasi, perlu unggah manual)
