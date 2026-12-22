@@ -74,7 +74,7 @@ function person(o){const g=new T.Group();sc.add(g);const P={g};const hip=new T.G
  return P}
 function reset(P,t,ph=0){P.g.visible=true;P.g.scale.setScalar(1);P.g.rotation.set(0,0,0);P.hip.position.y=.86+.012*Math.sin(t*3+ph);P.to.rotation.set(0,.03*Math.sin(t*1.3+ph),0);P.hd.rotation.set(.04*Math.sin(t*1.7+ph),.12*Math.sin(t*.9+ph),0);
  P.arm.forEach((a,i)=>{const s=i?1:-1;a.rotation.set(.06*Math.sin(t*2+ph),0,s*.14);a.f.rotation.set(-.25,0,0)});P.leg.forEach(l=>{l.rotation.set(0,0,0);l.k.rotation.set(0,0,0)});
- const bl=((t+ph)%2.7)<.12?.12:1;P.eyes.forEach(e=>e.scale.y=1.25*bl);mood(P,1)}
+ const bl=((t+ph+.6)%2.7)<.12?.12:1;P.eyes.forEach(e=>e.scale.y=1.25*bl);mood(P,1)}
 function mood(P,m){P.mo.rotation.z=m>0?Math.PI:0;P.mo.scale.y=m>0?1:.55;P.mo.position.y=m>0?.235:.17;P.brow.forEach((b,i)=>{b.rotation.z=m>0?0:(i?-1:1)*.35;b.position.y=m>0?.5:.51})}
 function walk(P,t){const w=t*9;P.leg.forEach((l,i)=>{const a=Math.sin(w+i*Math.PI);l.rotation.x=a*.65;l.k.rotation.x=Math.max(0,Math.sin(w+i*Math.PI+1.9))*.8});P.arm.forEach((a,i)=>a.rotation.x=-Math.sin(w+i*Math.PI)*.5);P.hip.position.y=.85+.05*Math.abs(Math.cos(w))}
 function arm(P,i,x,z=0,f=-.4){P.arm[i].rotation.x=x;P.arm[i].rotation.z=(i?1:-1)*(.12+z);P.arm[i].f.rotation.x=f}
