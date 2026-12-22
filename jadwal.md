@@ -11,3 +11,4 @@ Konten di bawah sudah dibuat dan diverifikasi. Tugas harian pukul 13.00 WIB mema
 | 2026-12-05 | Sabtu | Kupas Kasus Viral | Pelaku pengeroyokan masih anak, dihukum apa? (UU SPPA) | 2026-12-05/ |
 | 2026-12-06 | Ahad | Tanya Hukum | Di-PHK sepihak, apa hak saya? (UU 27/2026) | 2026-12-06/ |
 | 2026-12-07 | Senin | Pasal Hari Ini | PP Tunas: anak boleh punya akun medsos mulai usia berapa? | 2026-12-07/ |
+| 2026-12-23 | Rabu | Tanya Hukum | Beli tanah cuma pakai kuitansi, bisa balik nama? (video 3D, siap tayang; pakai MP4 apa adanya) | 2026-12-23/ |

@@ -14,6 +14,7 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - Belanja online barang tidak sesuai, apa hak konsumen?
 - Kena tilang elektronik (ETLE), cara cek dan bayarnya
 - Beli tanah tanpa sertifikat, apa risikonya?
+- Beli tanah cuma pakai kuitansi, bisa balik nama? (PP 24/1997 Pasal 37 ayat (1)) (dijadwalkan 2026-12-23)
 - Rekening diblokir karena judi online padahal bukan pelaku
 - Akun media sosial diretas dan dipakai menipu, siapa yang bertanggung jawab?
 
