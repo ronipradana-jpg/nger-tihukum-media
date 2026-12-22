@@ -55,4 +55,5 @@ Ambil topik teratas yang belum ada di `log.md`. Urutan pilar berputar: Tanya Huk
 - ~~Pengeroyokan pelajar oleh sesama anak: bagaimana hukumnya (UU SPPA)?~~ (sudah tayang 2026-12-05)
 - Penipuan berkedok kurir paket (file APK)
 - ~~Debt collector menarik kendaraan di jalan, bolehkah?~~ (sudah tayang 2026-12-17)
+- ~~Pesawat delay saat libur Nataru, apa hak penumpang? (Permenhub PM 89 Tahun 2015)~~ (sudah tayang 2026-12-22)
 - Rekaman CCTV tetangga diunggah ke medsos, melanggar hukum?
