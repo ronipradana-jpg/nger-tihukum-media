@@ -107,7 +107,7 @@ Satu pasal, satu cerita.
 ## Sudah tayang
 Hanya catatan. Jangan ambil topik dari sini.
 
-- Beli tanah cuma pakai kuitansi, bisa balik nama? (PP 24/1997 Pasal 37 ayat (1)) (dijadwalkan 2026-12-23)
+- Beli tanah cuma pakai kuitansi, bisa balik nama? (PP 24/1997 Pasal 37 ayat (1)) (sudah tayang 2026-12-23)
 - ~~Anak dirundung di sekolah, apa langkah hukum orang tua dan apa kewajiban sekolah?~~ (dibuat 2026-12-14; IG belum terkonfirmasi, perlu unggah manual)
 - ~~Diamankan polisi saat ikut demo, apa hak saya menurut KUHAP baru?~~ (sudah tayang 2026-12-02)
 - ~~Ditagih pinjol ilegal, wajib bayar?~~ (sudah tayang 2026-11-28)
