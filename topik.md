@@ -19,7 +19,7 @@ Semua topik di bawah baru ide. Pasal, tahun, dan nama WAJIB diverifikasi dari su
 
 ## Pidana
 - Setahun KUHP dan KUHAP baru (2 Jan 2027): perubahan yang paling terasa bagi warga (usulan analisis 2026-12-07) **KHUSUS 3 Jan 2027, giliran Pidana. Jangan diambil sebelum tanggal itu; pada 24 Des 2026 lewati dan ambil topik berikutnya.**
-- Menyimpan senjata api tanpa izin, apa ancamannya? (usulan analisis 2026-12-21)
+- ~~Menyimpan senjata api tanpa izin, apa ancamannya?~~ (sudah tayang 2026-12-24)
 - Penipuan berkedok kurir paket (file APK)
 - Membela diri sampai pelaku terluka, bisa dipidana?
 - Beli barang murah ternyata curian, apa akibatnya?
