@@ -154,6 +154,7 @@ window.frame=t=>{
 
 if(adegan.length!==B.length||K.length!==B.length)throw new Error(`Jumlah adegan ${adegan.length} / kamera ${K.length} harus = baris narasi ${B.length}`);
 window.ready=1}
-export function prasasti(tulisan,x){ // batu bertulisan di lapisan tanahconst g=new T.Group();g.position.set(x,-.86,Z+.05);sc.add(g);const bt=M(0xa79f93);const m=add(g,box(3.5,.92,.34,.1),bt);
+export function prasasti(tulisan,x){ // batu bertulisan di lapisan tanah
+const g=new T.Group();g.position.set(x,-.86,Z+.05);sc.add(g);const bt=M(0xa79f93);const m=add(g,box(3.5,.92,.34,.1),bt);
  add(g,new T.PlaneGeometry(3.3,.78),new T.MeshStandardMaterial({map:cv(1100,260,(c,w,h)=>{c.fillStyle='#a79f93';c.fillRect(0,0,w,h);for(let i=0;i<500;i++){c.fillStyle=R()<.5?'#00000012':'#ffffff14';c.fillRect(R()*w,R()*h,rr(3,20),rr(2,7))}c.font='400 100px Alfa';const z=Math.min(150,1000/c.measureText(tulisan).width*100);tx(c,tulisan,z,'#ffffff55',w/2+4,h/2+z*.37+4);tx(c,tulisan,z,'#3a2a24',w/2,h/2+z*.37)}),roughness:1}),0,0,.176);return g}
 export {T,D,B,DUR,Z,R,rr,cl,ss,lerp,pop,sc,cv,M,add,box,tree,person,reset,mood,walk,arm,talk,tx,lines,paper,tag};
