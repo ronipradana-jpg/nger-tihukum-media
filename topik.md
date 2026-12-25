@@ -72,7 +72,7 @@ Seluruh Indonesia, sesekali Sumatera Utara. Sudah pernah dibuat, JANGAN diulang:
 - Undang-Undang Simbur Cahaya di Palembang
 
 ## Hukum & Syariah
-- Anak angkat dalam Islam dan hukum Indonesia
+- ~~Anak angkat dalam Islam dan hukum Indonesia~~ (sudah tayang 2026-12-25)
 - Zakat bisa mengurangi pajak? Aturan zakat sebagai pengurang penghasilan kena pajak
 - Wakaf tanah: bolehkah diambil lagi oleh keluarga?
 - Poligami: apa syaratnya menurut undang-undang?
