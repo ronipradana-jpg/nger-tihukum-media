@@ -83,6 +83,7 @@ Seluruh Indonesia, sesekali Sumatera Utara. Sudah pernah dibuat, JANGAN diulang:
 
 ## Kupas Kasus Viral (cadangan)
 Netral dan edukatif. Jangan menyebut seseorang bersalah sebelum putusan tetap, dan jangan menyebar identitas anak.
+- ~~Dipukul saat cekcok lalu viral, bisa damai lewat keadilan restoratif? (KUHAP UU 20/2025)~~ (sudah dibuat 2026-12-27; IG belum tayang, TikTok via tugas Chrome)
 - Anggota Polri jadi tersangka: beda sidang etik (PTDH) dan proses pidana (usulan analisis 2026-12-21)
 - Kasus perundungan siswi SMAN 7 Malang: tersangka dewasa ajukan praperadilan, bagaimana proses hukumnya? (cek perkembangan sebelum tayang) (usulan analisis 2026-12-14)
 - Oknum polisi terlibat narkoba: sanksi pidana dan etik yang berlaku (usulan analisis 2026-12-14)
