@@ -10,7 +10,7 @@ Semua topik di bawah baru ide. Pasal, tahun, dan nama WAJIB diverifikasi dari su
 - Beli tanah tanpa sertifikat, apa risikonya?
 - Beda SHM, HGB, dan girik
 - Sertifikat ganda: dua orang pegang sertifikat untuk tanah yang sama
-- Tanah warisan belum dibagi, bolehkah dijual satu ahli waris?
+- ~~Tanah warisan belum dibagi, bolehkah dijual satu ahli waris?~~ (sudah dibuat untuk 2027-01-04)
 - Tanah terlantar bisa diambil negara?
 - Tanah kena proyek jalan: bagaimana ganti ruginya?
 - HGU habis, tanahnya kembali ke siapa?
@@ -18,7 +18,7 @@ Semua topik di bawah baru ide. Pasal, tahun, dan nama WAJIB diverifikasi dari su
 - Sertifikat tanah elektronik: apa yang berubah bagi pemilik?
 
 ## Pidana
-- Setahun KUHP dan KUHAP baru (2 Jan 2027): perubahan yang paling terasa bagi warga (usulan analisis 2026-12-07) **KHUSUS 3 Jan 2027, giliran Pidana. Jangan diambil sebelum tanggal itu; pada 24 Des 2026 lewati dan ambil topik berikutnya.**
+- ~~Setahun KUHP dan KUHAP baru (2 Jan 2027): perubahan yang paling terasa bagi warga (usulan analisis 2026-12-07) KHUSUS 3 Jan 2027, giliran Pidana. Jangan diambil sebelum tanggal itu; pada 24 Des 2026 lewati dan ambil topik berikutnya.~~ (sudah dibuat untuk 2027-01-03)
 - ~~Menyimpan senjata api tanpa izin, apa ancamannya?~~ (sudah tayang 2026-12-24)
 - Penipuan berkedok kurir paket (file APK)
 - Membela diri sampai pelaku terluka, bisa dipidana?
@@ -62,7 +62,7 @@ Semua topik di bawah baru ide. Pasal, tahun, dan nama WAJIB diverifikasi dari su
 Seluruh Indonesia, sesekali Sumatera Utara. Sudah pernah dibuat, JANGAN diulang: kuli kontrak Deli dan poenale sanctie, Kesultanan Deli, arca Buddha Barus, bika ambon, Kerajaan Kutai, Batu Persidangan Siallagan.
 - Peristiwa Tanjung Morawa 1953: sengketa tanah yang menjatuhkan kabinet
 - Cultuurstelsel: aturan tanam paksa dan perlawanan lewat tulisan
-- Agrarische Wet 1870 dan asas domein: tanah tanpa bukti dianggap milik negara
+- ~~Agrarische Wet 1870 dan asas domein: tanah tanpa bukti dianggap milik negara~~ (sudah dibuat untuk 2027-01-02)
 - Fondrako: hukum adat Nias
 - Putusan Mahkamah Agung 1961 soal hak waris anak perempuan Karo
 - Kitab hukum Majapahit: Kutaramanawa
@@ -92,7 +92,7 @@ Netral dan edukatif. Jangan menyebut seseorang bersalah sebelum putusan tetap, d
 ## Tanya Hukum
 Utamakan pertanyaan nyata dari komentar pengikut.
 - Beli barang atau tanah yang ternyata hasil kejahatan orang lain, bisa ikut dirampas negara? (UU Perampasan Aset) (usulan analisis 2026-12-07)
-- Ijazah ditahan perusahaan, boleh atau tidak?
+- ~~Ijazah ditahan perusahaan, boleh atau tidak?~~ (sudah dibuat untuk 2026-12-30)
 - Kos-kosan menolak mengembalikan uang jaminan, harus apa?
 - Dipanggil polisi sebagai saksi, wajib datang?
 - Tetangga memutar musik keras tiap malam, bisa dilaporkan?
@@ -103,7 +103,7 @@ Satu pasal, satu cerita.
 - UU PDP: hak Anda atas data pribadi
 - UU Ketenagakerjaan: aturan kontrak PKWT (cek UU 27/2026)
 - UU Perampasan Aset: kapan berlaku dan cara mengajukan keberatan (usulan analisis 2026-12-07)
-- Pasal 1365 KUHPerdata: merugikan orang lain wajib mengganti
+- ~~Pasal 1365 KUHPerdata: merugikan orang lain wajib mengganti~~ (sudah dibuat untuk 2027-01-01)
 
 ## Sudah tayang
 Hanya catatan. Jangan ambil topik dari sini.

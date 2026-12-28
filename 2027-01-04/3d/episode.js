@@ -1,0 +1,17 @@
+// 4 Jan 2027, Agraria: tanah warisan dijual satu ahli waris
+import {W,person,tag,diKepala,diTitik,diAtas,hold,show,panjang,kantor,meja,centang,silang,capStempel,kacaPembesar,arm,mood,talk,lerp,cl,ss,pop,buatHero,kartu,dok,rumah,uang,bidang,muncul,masuk,lambai,cap,mulai,ada} from './bantu.js';
+const H=buatHero(),kk=person({shirt:0xb03a48,pants:0x33363f,hair:0x1a120c,fat:1.12,skin:0xb87d55}),ad=person({shirt:0x8a5fb0,bun:1,hair:0x23150f,skin:0xd9a27a}),pb=person({shirt:0xe8a91c,pants:0x4a3b2a,cap:0x2f7d57,skin:0xc98d63});
+kantor(20,'PENGADILAN');meja(40,'PPAT');
+const R=rumah(0xe9dcc0,0x8a3f2a),sr=dok('SERTIFIKAT',W.h),u=uang(),bd=[0xb03a48,0x1c3f7a,0x8a5fb0].map(c=>bidang(c)),sj=dok('SETUJU',W.h,'BERTIGA'),gg=dok('GUGATAN',W.m),an=dok('ATAS NAMA',W.h,'ORANG TUA'),mg=kacaPembesar(),lk=[dok('1',W.n,'SURAT WARIS'),dok('2',W.k,'PEMBAGIAN'),dok('3',W.h,'JUAL')],st=capStempel(),X=[silang(),silang()],C=[0,1,2].map(()=>centang());
+tag('Kakak',0,.2,2.2,diKepala(kk,2.7));tag('Pembeli',0,.2,2.2,diKepala(pb,2.7));tag('Milik bersama',1,panjang(1)*.4,9,diTitik(0,2.95,-.6));tag('Tidak bisa',2,panjang(2)*.68,9,diTitik(1.2,1.9,.8));tag('Ahli waris lain',4,.6,9,diTitik(18.9,2.8,1));tag('Cek namanya',5,panjang(5)*.4,9,diTitik(.9,2.75,1.2));
+const adegan=[
+({t,s,L})=>{show(R,1);R.position.set(0,0,-2.2);R.utuh.visible=true;ada(kk,-1.2,1,.8);ada(pb,1.2,1,-.8);arm(kk,1,-1.35,0,-.35);arm(pb,0,-1.35,0,-.35);const k=ss((s-.8)/1);muncul(sr,s,-1,lerp(-.45,.45,k),1.75,1.4,.62);muncul(u,s,-1,lerp(.45,-.45,k),1.05,1.5,.7);if(s>L*.5){H.g.visible=true;H.g.position.set(-2.1,0,-1.6);H.g.rotation.y=.6;mood(H,-1);arm(H,0,-2.5,.2,-1.1);arm(H,1,-2.5,.2,-1.1)}},
+({t,s,L})=>{bd.forEach((b,i)=>{muncul(b,s,.2+i*.3,-1.55+i*1.55,0,.7,1,0)});[kk,H,ad].forEach((p,i)=>{ada(p,-1.55+i*1.55,.3);p.g.position.y=.14;arm(p,1,-2.5,.2,-.3)})},
+({t,s,L})=>{const m=s>L*.55;bd.forEach((b,i)=>{show(b,1);b.position.set(-1.55+i*1.55,i&&!m?0:.03,.7)});ada(kk,-1.55,.4,m?.6:0);kk.g.position.y=.14;if(m){mood(kk,-1);arm(kk,1,-1.5,.4,-.1)}else arm(kk,1,-2.4,.1,-.3);X.forEach((x,i)=>{show(x,pop((s-L*(.6+.1*i))/.3)*.75);x.position.set(i*1.55,.9,1.5)})},
+({t,s,L})=>{ada(kk,38.5,1,.5);ada(H,39.6,-.65,.1);H.g.position.y=.35;ada(ad,41.5,1,-.5);[kk,ad].forEach((p,i)=>arm(p,i?0:1,-1.2,0,-.5));muncul(sj,s,.4,40.2,2.0,1.0,1.1);C.forEach((c,i)=>{show(c,pop((s-L*(.4+.13*i))/.25)*.3);c.position.set(39.88+i*.33,1.65,1.3)})},
+({t,s,L})=>{const w=masuk(H,t,s,16.4,18.4,1.1,1,.4);H.g.visible=true;const v=masuk(ad,t,s,17.4,19.5,.7,1,.4);ad.g.visible=true;if(w)arm(H,1,-1.3,0,-.4);if(v)arm(ad,1,-1.5,.1,-.2);muncul(gg,s,.7,21.1,1.7,1.4,1.1)},
+({t,s,L})=>{ada(pb,-1.4,1,.6);arm(pb,1,-1.5,0,-.3);if(s<L*.35)mood(pb,-1);muncul(an,s,.3,.9,1.5,1.2,1.25);const a=t*2;show(mg,pop((s-L*.35)/.3)*.85);mg.position.set(.75+.35*Math.cos(a),1.4+.15*Math.sin(a),1.6)},
+({t,s,L})=>{ada(H,0,-.8);arm(H,1,-1.7,.3,-.2);lk.forEach((k,i)=>{const a=L*[.12,.5,.78][i];muncul(k,s,a,-1.5+i*1.5,1.4,1.2,1);show(C[i],pop((s-a-.35)/.25)*.42);C[i].position.set(-1.2+i*1.5,.95,1.5)})},
+({t})=>{lambai(H,t);ada(kk,-1.7,.1);lambai(kk,t,1,1);ada(ad,1.7,.1);lambai(ad,t,0,2)}];
+mulai({hero:H,tokoh:[kk,ad,pb],props:[R,sr,u,...bd,sj,gg,an,mg,...lk,st.stamp,st.seal,...X,...C],adegan,ada:[1,3,4,6,7],bicara:[1,6,7],hukum:{teks:'Pasal 1471 KUHPerdata',dari:2,sampai:3},
+batu:[['SAH ATAU TIDAK?',0],['MILIK BERSAMA',0],['HANYA BAGIANNYA',0],['HARUS SETUJU',40],['BISA DIGUGAT',20],['CEK SERTIFIKAT',0],['URUTAN AMAN',0],['NGERTI HUKUM',0]]});
