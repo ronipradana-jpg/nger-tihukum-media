@@ -12,3 +12,4 @@ Konten di bawah sudah dibuat dan diverifikasi. Tugas harian pukul 13.00 WIB mema
 | 2026-12-06 | Ahad | Tanya Hukum | Di-PHK sepihak, apa hak saya? (UU 27/2026) | 2026-12-06/ |
 | 2026-12-07 | Senin | Pasal Hari Ini | PP Tunas: anak boleh punya akun medsos mulai usia berapa? | 2026-12-07/ |
 | 2026-12-23 | Rabu | Tanya Hukum | Beli tanah cuma pakai kuitansi, bisa balik nama? (video 3D, siap tayang; pakai MP4 apa adanya) | 2026-12-23/ |
+| 2026-12-29 | Selasa | Perdata | Belanja online barang tidak sesuai (video 26 Des yang belum tayang di Instagram; YouTube sudah terjadwal 29 Des 17.00, TikTok sudah tayang 27 Des; pakai apa adanya) | 2026-12-29/ |
