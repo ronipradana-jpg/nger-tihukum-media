@@ -39,7 +39,7 @@ Semua topik di bawah baru ide. Pasal, tahun, dan nama WAJIB diverifikasi dari su
 - Perjanjian pranikah, masih bisa dibuat setelah menikah?
 
 ## HTN
-- Apa bedanya DPR, DPD, dan MPR?
+- ~~Apa bedanya DPR, DPD, dan MPR?~~ (dibuat 2026-12-28; IG, YouTube, TikTok via tugas Chrome)
 - Warga biasa bisa menguji undang-undang ke MK?
 - Presiden bisa diberhentikan? Begini jalurnya
 - Perppu: aturan darurat yang bisa dibuat presiden
