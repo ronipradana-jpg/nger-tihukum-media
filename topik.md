@@ -29,7 +29,7 @@ Semua topik di bawah baru ide. Pasal, tahun, dan nama WAJIB diverifikasi dari su
 - UU ITE: kapan unggahan medsos bisa dipidana
 
 ## Perdata
-- ~~Belanja online barang tidak sesuai, apa hak konsumen?~~ (dibuat 2026-12-26; IG menunggu unggah manual)
+- ~~Belanja online barang tidak sesuai, apa hak konsumen?~~ (dibuat 2026-12-26; video siap ulang 2026-12-29 untuk IG lewat tugas Chrome)
 - "Barang yang sudah dibeli tidak dapat dikembalikan", sah atau tidak?
 - Perjanjian lisan tanpa surat, apakah mengikat?
 - Kontrak pakai meterai: tanpa meterai batal?
