@@ -51,7 +51,7 @@ Semua topik di bawah baru ide. Pasal, tahun, dan nama WAJIB diverifikasi dari su
 ## HAN
 - Izin usahamu dicabut pemerintah, bisa digugat ke PTUN?
 - Pejabat diam saja atas permohonanmu, apa akibat hukumnya?
-- Warga minta data ke kantor pemerintah, wajib diberi?
+- ~~Warga minta data ke kantor pemerintah, wajib diberi?~~ (sudah dibuat untuk 2026-12-31)
 - Lapor pelayanan publik yang buruk: apa tugas Ombudsman?
 - Apa itu diskresi pejabat, dan kapan jadi penyalahgunaan wewenang?
 - Kena tilang elektronik (ETLE): cara cek dan bayarnya
