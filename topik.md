@@ -62,7 +62,7 @@ Semua topik di bawah baru ide. Pasal, tahun, dan nama WAJIB diverifikasi dari su
 Seluruh Indonesia, sesekali Sumatera Utara. Sudah pernah dibuat, JANGAN diulang: kuli kontrak Deli dan poenale sanctie, Kesultanan Deli, arca Buddha Barus, bika ambon, Kerajaan Kutai, Batu Persidangan Siallagan.
 - Peristiwa Tanjung Morawa 1953: sengketa tanah yang menjatuhkan kabinet
 - Cultuurstelsel: aturan tanam paksa dan perlawanan lewat tulisan
-- ~~Agrarische Wet 1870 dan asas domein: tanah tanpa bukti dianggap milik negara~~ (sudah dibuat untuk 2027-01-02)
+- ~~Agrarische Wet 1870 dan asas domein: tanah tanpa bukti dianggap milik negara~~ (sudah tayang 2027-01-02)
 - Fondrako: hukum adat Nias
 - Putusan Mahkamah Agung 1961 soal hak waris anak perempuan Karo
 - Kitab hukum Majapahit: Kutaramanawa
